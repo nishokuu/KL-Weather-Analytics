@@ -159,17 +159,27 @@ div[data-testid="stPlotlyChart"] {
     padding: .5rem;
     box-shadow: 0 8px 24px rgba(43, 72, 130, .04);
 }
-.stButton > button {
+.stButton > button,
+.stButton > button p,
+.stButton > button span,
+[data-testid="stBaseButton-primary"],
+[data-testid="stBaseButton-primary"] p,
+[data-testid="stBaseButton-primary"] span {
     border: 0;
     border-radius: 12px;
     padding: .62rem 1.15rem;
-    font-weight: 700;
-    color: white;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    opacity: 1 !important;
     background: linear-gradient(110deg, #477fe8, #8065df);
     box-shadow: 0 7px 18px rgba(94, 111, 220, .22);
 }
-.stButton > button:hover {
-    color: white;
+.stButton > button:hover,
+.stButton > button:hover p,
+.stButton > button:hover span {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
     border: 0;
     background: linear-gradient(110deg, #356edb, #7054d1);
 }
@@ -319,7 +329,7 @@ with st.sidebar:
     st.markdown("---")
     st.caption("Data source")
     st.caption("Open-Meteo Historical Weather API")
-    st.caption("CSC4600 · Data Mining Mini Project")
+    st.caption("CCS4600 · Data Mining Mini Project")
 
 # ---------------------------------------------------------
 # OVERVIEW
@@ -629,7 +639,7 @@ elif page == "Projection":
 # ---------------------------------------------------------
 st.markdown("---")
 st.markdown(
-    '<div class="footer">CSC4600 Data Mining Mini Project · Kuala Lumpur Weather Analytics '
+    '<div class="footer">CCS4600 Data Mining Mini Project · Kuala Lumpur Weather Analytics '
     '· Historical data: Open-Meteo Historical Weather API</div>',
     unsafe_allow_html=True
 )
